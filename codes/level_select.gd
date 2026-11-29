@@ -2,6 +2,7 @@ extends Control
 
 @onready var progress: ProgressBar = $Progress
 @onready var cards: Node = $HBox/Cards
+@onready var best_value: Label = $BestCard/BestValue
 
 func _on_back_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
@@ -17,4 +18,12 @@ func update_progress() -> void:
 	for i in children.size():
 		if children[i].visible:
 			progress.value = i + 1
+			return
+
+# keeps the best score card up to date, so it changes as soon as the map
+# or the difficulty changes
+func _process(_delta: float) -> void:
+	for card in cards.get_children():
+		if card.visible:
+			best_value.text = str(ScoreTracker.get_best(card.level))
 			return

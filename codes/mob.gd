@@ -6,6 +6,7 @@ extends CharacterBody2D
 @export var health := 1
 @export var komsg := ""
 @export var damage := 0
+@export var points := 0
 
 
 #despawn feature
@@ -20,7 +21,7 @@ var knocked_out := false
 func _ready() -> void:
 	$AnimatedSprite2D.play("default")
 	$Hitbox.body_entered.connect(_on_hitbox_body_entered)
-	# ▼▼▼ ADDED ▼▼▼
+
 	# the player and this mob ignore each other's body collision,
 	# so the player can't push the mob (the Hitbox Area2D still deals damage)
 	await get_tree().process_frame # wait a frame so the player exists
@@ -28,7 +29,6 @@ func _ready() -> void:
 		if p is PhysicsBody2D: # skip other nodes in the group (e.g. the tutorial node)
 			add_collision_exception_with(p)
 			p.add_collision_exception_with(self)
-	# ▲▲▲ END ADDED ▲▲▲
 
 func _on_hitbox_body_entered(body):
 	if "Player" in body.name:
@@ -65,6 +65,7 @@ func take_damage(damage: int, source_x = null) -> void:
 
 func KnockOut() -> void:
 	knocked_out = true
+	ScoreTracker.register_knockout(self)
 	velocity = Vector2.ZERO
 	print(komsg)
 	rotation_degrees = 90

@@ -17,7 +17,6 @@
 [ext_resource type="Texture2D" uid="uid://c3iixojaqsoce" path="res://Custom assets/items free.png" id="13_oprun"]
 [ext_resource type="Texture2D" uid="uid://coi65ndtccc80" path="res://Custom assets/fx_immune.png" id="15_oprun"]
 [ext_resource type="Texture2D" uid="uid://dh4ox3va7tjs2" path="res://Custom assets/fx_speed.png" id="16_a8ls1"]
-[ext_resource type="PackedScene" uid="uid://se427u24wdf5" path="res://scenes/start_screen.tscn" id="18_fulsm"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_8iwks"]
 animations = [{
@@ -192,8 +191,6 @@ texture = ExtResource("13_f1ej7")
 position = Vector2(569.83575, -9.918213e-05)
 scale = Vector2(1.0000001, 1)
 texture = ExtResource("13_f1ej7")
-
-[node name="start_screen" parent="Camera2D" unique_id=1916908168 instance=ExtResource("18_fulsm")]
 
 [node name="PickupArea" type="Area2D" parent="." unique_id=1154365965]
 

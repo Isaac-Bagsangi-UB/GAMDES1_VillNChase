@@ -5,14 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="2_myx47"]
 [ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="3_5d2l8"]
 [ext_resource type="PackedScene" uid="uid://1xbcnhb6qyal" path="res://scenes/volume.tscn" id="3_v4r4p"]
-[ext_resource type="Texture2D" uid="uid://b68h5htm3g20d" path="res://Custom assets/main_menu_text.png" id="4_5d2l8"]
-[ext_resource type="Texture2D" uid="uid://b8lf7ygx6jc20" path="res://Custom assets/restart_text.png" id="5_knqa7"]
+[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://fonts/slkscrb.ttf" id="5_ofnjo"]
 [ext_resource type="PackedScene" uid="uid://54hm0itp47l0" path="res://scenes/fullscreen_button.tscn" id="7_1s2dm"]
-[ext_resource type="Texture2D" uid="uid://c8ex77y7kop5i" path="res://Custom assets/continue_text.png" id="8_88e76"]
 [ext_resource type="Texture2D" uid="uid://oo488hatjn46" path="res://Custom assets/paused_icon.png" id="9_1rgno"]
-[ext_resource type="Texture2D" uid="uid://c1hljh8gyfxj3" path="res://Custom assets/no.png" id="10_71k7c"]
 [ext_resource type="Script" uid="uid://cgx62k4befjqt" path="res://codes/confirmation.gd" id="10_ofnjo"]
-[ext_resource type="Texture2D" uid="uid://ds5dm24hia0y4" path="res://Custom assets/yes.png" id="11_cmnsq"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="11_cmnsq"]
+[ext_resource type="PackedScene" uid="uid://dwjet83buasqx" path="res://scenes/controls.tscn" id="11_ofnjo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_knqa7"]
 content_margin_left = 8.0
@@ -35,7 +33,6 @@ process_mode = 3
 script = ExtResource("1_n87rw")
 
 [node name="Menu" type="Control" parent="." unique_id=776121284]
-visible = false
 custom_minimum_size = Vector2(200, 90)
 layout_mode = 3
 anchors_preset = 15
@@ -75,10 +72,19 @@ texture_hover = ExtResource("3_5d2l8")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/Continue" unique_id=486959615]
-position = Vector2(145.99998, 37.00001)
+[node name="Continue_txt" type="Label" parent="Menu/Continue" unique_id=1112276472]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("8_88e76")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 55
+text = "Continue"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Restart" type="TextureButton" parent="Menu" unique_id=400156482]
 layout_mode = 1
@@ -100,10 +106,53 @@ texture_hover = ExtResource("3_5d2l8")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/Restart" unique_id=554529049]
-position = Vector2(145.99998, 37.00001)
+[node name="Restart_txt" type="Label" parent="Menu/Restart" unique_id=328333232]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("5_knqa7")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 55
+text = "RESTART"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls_btn" type="TextureButton" parent="Menu" unique_id=647554277]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -144.0
+offset_top = -208.0
+offset_right = 147.5
+offset_bottom = -131.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+size_flags_vertical = 0
+texture_normal = ExtResource("2_myx47")
+texture_hover = ExtResource("3_5d2l8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Controls_txt" type="Label" parent="Menu/Controls_btn" unique_id=757137371]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 55
+text = "Controls"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="volume" parent="Menu" unique_id=1820142734 instance=ExtResource("3_v4r4p")]
 layout_mode = 1
@@ -158,10 +207,19 @@ texture_hover = ExtResource("3_5d2l8")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/toMain" unique_id=466049183]
-position = Vector2(145.99998, 37.00001)
+[node name="Controls_txt" type="Label" parent="Menu/toMain" unique_id=1488818885]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("4_5d2l8")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 49
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Confirmation" type="Control" parent="Menu" unique_id=877338357]
 visible = false
@@ -208,6 +266,7 @@ anchor_right = 1.0
 offset_bottom = 260.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.95, 0.9, 0.8, 1)
+theme_override_fonts/font = ExtResource("11_cmnsq")
 theme_override_font_sizes/font_size = 28
 theme_override_styles/normal = SubResource("StyleBoxFlat_knqa7")
 text = "ARE YOU SURE?
@@ -234,10 +293,19 @@ texture_hover = ExtResource("3_5d2l8")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/Confirmation/no" unique_id=318281399]
-position = Vector2(128.99997, 31.000011)
-scale = Vector2(0.61791044, 0.5454552)
-texture = ExtResource("10_71k7c")
+[node name="No_txt" type="Label" parent="Menu/Confirmation/no" unique_id=1792988529]
+layout_mode = 0
+offset_left = -0.24998283
+offset_top = -0.25000858
+offset_right = 379.69156
+offset_bottom = 109.74984
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 55
+text = "No"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="yes" type="TextureButton" parent="Menu/Confirmation" unique_id=1946877726]
 layout_mode = 1
@@ -259,13 +327,26 @@ texture_hover = ExtResource("3_5d2l8")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/Confirmation/yes" unique_id=1922023408]
-position = Vector2(128.99997, 31.000011)
-scale = Vector2(0.61791044, 0.5454552)
-texture = ExtResource("11_cmnsq")
+[node name="Yes_txt" type="Label" parent="Menu/Confirmation/yes" unique_id=1015686300]
+layout_mode = 0
+offset_left = -0.24998283
+offset_top = -0.25000858
+offset_right = 379.69156
+offset_bottom = 109.74984
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("5_ofnjo")
+theme_override_font_sizes/font_size = 55
+text = "yes"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" parent="Menu" unique_id=1916908168 instance=ExtResource("11_ofnjo")]
+visible = false
 
 [connection signal="pressed" from="Menu/Continue" to="." method="_on_continue_pressed"]
 [connection signal="pressed" from="Menu/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Menu/Controls_btn" to="Menu" method="_on_controls_btn_pressed"]
 [connection signal="pressed" from="Menu/toMain" to="Menu" method="_on_to_main_pressed"]
 [connection signal="pressed" from="Menu/Confirmation/no" to="Menu" method="_on_no_pressed"]
 [connection signal="pressed" from="Menu/Confirmation/yes" to="Menu/Confirmation" method="_on_yes_pressed"]

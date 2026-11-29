@@ -9,8 +9,7 @@
 [ext_resource type="Script" uid="uid://c6p6jq0dvyg2" path="res://codes/mainmenu_title_2.gd" id="6_oa1go"]
 [ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="7_jk1qb"]
 [ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="8_5dd4i"]
-[ext_resource type="Texture2D" uid="uid://c4yjnfu6wwo3g" path="res://Custom assets/main_text1.png" id="9_5dd4i"]
-[ext_resource type="Texture2D" uid="uid://b1k2tip5rvrmf" path="res://Custom assets/main_text2.png" id="11_lgwnu"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="9_flqon"]
 [ext_resource type="PackedScene" uid="uid://1xbcnhb6qyal" path="res://scenes/volume.tscn" id="12_rcqid"]
 [ext_resource type="PackedScene" uid="uid://54hm0itp47l0" path="res://scenes/fullscreen_button.tscn" id="13_1ajci"]
 
@@ -70,10 +69,18 @@ texture_hover = ExtResource("8_5dd4i")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="start" unique_id=395224538]
-position = Vector2(104.99999, 24.000011)
-scale = Vector2(0.6019417, 0.5454552)
-texture = ExtResource("9_5dd4i")
+[node name="Start_txt" type="Label" parent="start" unique_id=1606824377]
+layout_mode = 0
+offset_left = 18.000002
+offset_right = 279.7708
+offset_bottom = 89.83325
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("9_flqon")
+theme_override_font_sizes/font_size = 55
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="GameCleared" type="AudioStreamPlayer" parent="." unique_id=1452670038]
 stream = ExtResource("2_ekxnf")
@@ -94,10 +101,18 @@ texture_hover = ExtResource("8_5dd4i")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="exit" unique_id=57622586]
-position = Vector2(104.99999, 24.000011)
-scale = Vector2(0.6019417, 0.5454552)
-texture = ExtResource("11_lgwnu")
+[node name="Quit_txt" type="Label" parent="exit" unique_id=1002647780]
+layout_mode = 0
+offset_left = 18.000002
+offset_right = 279.7708
+offset_bottom = 89.83325
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("9_flqon")
+theme_override_font_sizes/font_size = 55
+text = "Quit"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="volume" parent="." unique_id=1820142734 instance=ExtResource("12_rcqid")]
 anchors_preset = 5
@@ -116,5 +131,6 @@ offset_right = 127.0
 offset_bottom = 80.0
 
 [connection signal="pressed" from="start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]
 
 [editable path="fullscreen_button"]

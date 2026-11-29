@@ -18,6 +18,7 @@ config/icon="res://Custom assets/icon.svg"
 [autoload]
 
 GameSettings="*uid://clnqjyys6g6q6"
+ScoreTracker="*uid://x3ajl1juhqfd"
 
 [display]
 

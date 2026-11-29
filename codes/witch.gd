@@ -30,6 +30,7 @@ func take_damage(damage: int, source_x = null) -> void:
 
 func KnockOut() -> void:
 	knocked_out = true
+	ScoreTracker.register_knockout(self)
 	velocity = Vector2.ZERO
 	print("witch knocked out")
 	rotation_degrees = 90
