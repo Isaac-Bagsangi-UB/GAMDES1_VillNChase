@@ -2,12 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bthb6xcxeeocb" path="res://codes/death.gd" id="1_0hhgj"]
 [ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="3_shhaa"]
+[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://fonts/slkscrb.ttf" id="4_7205l"]
 [ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="4_npx8y"]
-[ext_resource type="Texture2D" uid="uid://b8lf7ygx6jc20" path="res://Custom assets/restart_text.png" id="5_qttbc"]
 [ext_resource type="PackedScene" uid="uid://1xbcnhb6qyal" path="res://scenes/volume.tscn" id="6_a60g8"]
 [ext_resource type="Texture2D" uid="uid://il13yv1mnw7g" path="res://Custom assets/game_over.png" id="7_2m3wi"]
 [ext_resource type="PackedScene" uid="uid://54hm0itp47l0" path="res://scenes/fullscreen_button.tscn" id="7_48ncm"]
-[ext_resource type="Texture2D" uid="uid://b68h5htm3g20d" path="res://Custom assets/main_menu_text.png" id="9_5vgaw"]
 
 [node name="Death" type="CanvasLayer" unique_id=812656376]
 process_mode = 3
@@ -53,10 +52,19 @@ texture_hover = ExtResource("4_npx8y")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/Restart" unique_id=1136097814]
-position = Vector2(145.99998, 37.00001)
+[node name="Restart_txt" type="Label" parent="Menu/Restart" unique_id=416074392]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("5_qttbc")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("4_7205l")
+theme_override_font_sizes/font_size = 55
+text = "Restart"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="volume" parent="Menu" unique_id=1820142734 instance=ExtResource("6_a60g8")]
 layout_mode = 1
@@ -112,10 +120,19 @@ texture_hover = ExtResource("4_npx8y")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu/toMain" unique_id=1630860067]
-position = Vector2(145.99998, 37.00001)
+[node name="Giveup_txt" type="Label" parent="Menu/toMain" unique_id=746052061]
+layout_mode = 0
+offset_left = 25.500004
+offset_top = 13.999992
+offset_right = 384.49988
+offset_bottom = 109.33321
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("9_5vgaw")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("4_7205l")
+theme_override_font_sizes/font_size = 55
+text = "Give up"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="Menu/Restart" to="." method="_on_restart_pressed"]
 [connection signal="pressed" from="Menu/toMain" to="." method="_on_to_main_pressed"]

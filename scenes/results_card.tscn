@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://bb7yhkfby1ctr"]
+
+[ext_resource type="Script" uid="uid://coewu5uxoquoy" path="res://codes/results_card.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dlqg0d3hnx6fc" path="res://Custom assets/tutorial_card.png" id="2_card"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="3_gshvx"]
+
+[sub_resource type="Theme" id="Theme_results"]
+default_font_size = 24
+
+[node name="ResultsCard" type="Control" unique_id=1614733240]
+process_mode = 3
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 500.0
+offset_bottom = 606.0
+theme = SubResource("Theme_results")
+script = ExtResource("1_script")
+
+[node name="Card" type="TextureRect" parent="." unique_id=1383149980]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_card")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="." unique_id=1312881203]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 10.0
+offset_right = 446.0
+offset_bottom = 92.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 50
+text = "SCORE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MobsHeaderLabel" type="Label" parent="." unique_id=1806024340]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 124.0
+offset_right = 456.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(0.9, 0.55, 0.55, 1)
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "MOBS KNOCKED DOWN"
+vertical_alignment = 1
+
+[node name="FastBoyLabel" type="Label" parent="." unique_id=2057603611]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 190.0
+offset_right = 300.0
+offset_bottom = 226.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "Fast Boy"
+vertical_alignment = 1
+
+[node name="FastBoyCount" type="Label" parent="." unique_id=770678035]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 190.0
+offset_right = 456.0
+offset_bottom = 226.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="WitchLabel" type="Label" parent="." unique_id=1518226039]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 246.0
+offset_right = 300.0
+offset_bottom = 282.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "Witch"
+vertical_alignment = 1
+
+[node name="WitchCount" type="Label" parent="." unique_id=1116122273]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 246.0
+offset_right = 456.0
+offset_bottom = 282.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="BuffPoliceLabel" type="Label" parent="." unique_id=1918964521]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 302.0
+offset_right = 300.0
+offset_bottom = 338.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "Buff Police"
+vertical_alignment = 1
+
+[node name="BuffPoliceCount" type="Label" parent="." unique_id=1081967005]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 302.0
+offset_right = 456.0
+offset_bottom = 338.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="TimeLeftLabel" type="Label" parent="." unique_id=538772504]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 400.0
+offset_right = 300.0
+offset_bottom = 436.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "Time left"
+vertical_alignment = 1
+
+[node name="TimeLeft" type="Label" parent="." unique_id=2027837551]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 400.0
+offset_right = 456.0
+offset_bottom = 436.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HeartsLeftLabel" type="Label" parent="." unique_id=1088184072]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 456.0
+offset_right = 300.0
+offset_bottom = 492.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "Hearts left"
+vertical_alignment = 1
+
+[node name="HeartsLeft" type="Label" parent="." unique_id=289580550]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 456.0
+offset_right = 456.0
+offset_bottom = 492.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 35
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="totalpoints" type="Label" parent="." unique_id=976723618]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 512.0
+offset_right = 302.0
+offset_bottom = 560.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 40
+text = "Total Points:"
+vertical_alignment = 1
+
+[node name="totalpoints2" type="Label" parent="." unique_id=1549766554]
+layout_mode = 0
+offset_left = 365.0
+offset_top = 515.0
+offset_right = 458.0
+offset_bottom = 556.0
+theme_override_fonts/font = ExtResource("3_gshvx")
+theme_override_font_sizes/font_size = 40
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="." unique_id=1156014152]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 485.0
+offset_right = 452.0
+offset_bottom = 495.0
+
+[node name="HSeparator2" type="HSeparator" parent="." unique_id=838945714]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 336.0
+offset_right = 452.0
+offset_bottom = 347.0

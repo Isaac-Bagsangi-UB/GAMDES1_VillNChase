@@ -5,9 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://c8pkc14fp82a3" path="res://Custom assets/Level_finished_text.png" id="3_4bpax"]
 [ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="4_b7qwe"]
 [ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="5_1l01k"]
-[ext_resource type="Texture2D" uid="uid://c5dsa1wyin2oy" path="res://Custom assets/level_select_btn_txt.png" id="6_xtdvl"]
-[ext_resource type="Texture2D" uid="uid://b8lf7ygx6jc20" path="res://Custom assets/restart_text.png" id="7_ljuh2"]
-[ext_resource type="Texture2D" uid="uid://b68h5htm3g20d" path="res://Custom assets/main_menu_text.png" id="8_oqno0"]
+[ext_resource type="PackedScene" uid="uid://bb7yhkfby1ctr" path="res://scenes/results_card.tscn" id="7_qakgl"]
+[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://fonts/slkscrb.ttf" id="8_4bpax"]
 
 [node name="Complete" type="CanvasLayer" unique_id=812656376]
 process_mode = 3
@@ -38,10 +37,10 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -220.5
-offset_top = 28.0
-offset_right = 220.5
-offset_bottom = 106.0
+offset_left = -542.0
+offset_top = 9.0
+offset_right = 47.0
+offset_bottom = 187.0
 grow_horizontal = 2
 texture = ExtResource("3_4bpax")
 
@@ -52,10 +51,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -144.0
-offset_top = -392.0
-offset_right = 147.5
-offset_bottom = -315.0
+offset_left = -387.0
+offset_top = -393.0
+offset_right = -95.5
+offset_bottom = -316.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
@@ -66,17 +65,31 @@ ignore_texture_size = true
 stretch_mode = 0
 metadata/_edit_group_ = true
 
-[node name="Restart" type="TextureButton" parent="Menu2/Level selection" unique_id=506278915]
+[node name="Levelslct_txt" type="Label" parent="Menu2/Level selection" unique_id=1381011368]
+layout_mode = 0
+offset_left = 25.500004
+offset_right = 384.49988
+offset_bottom = 140.66663
+scale = Vector2(0.6685238, 0.5454552)
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("8_4bpax")
+theme_override_font_sizes/font_size = 55
+text = "Select
+Level"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Restart" type="TextureButton" parent="Menu2" unique_id=506278915]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -146.75
-offset_top = 12.0
-offset_right = 144.75
-offset_bottom = 89.0
+offset_left = -388.0
+offset_top = -304.0
+offset_right = -96.5
+offset_bottom = -227.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
@@ -87,22 +100,30 @@ ignore_texture_size = true
 stretch_mode = 0
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu2/Level selection/Restart" unique_id=188133962]
-position = Vector2(145.99998, 37.00001)
+[node name="Restart_txt" type="Label" parent="Menu2/Restart" unique_id=1171183395]
+layout_mode = 0
+offset_left = 25.500004
+offset_right = 384.49988
+offset_bottom = 140.66663
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("7_ljuh2")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("8_4bpax")
+theme_override_font_sizes/font_size = 55
+text = "Restart"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="toMain" type="TextureButton" parent="Menu2/Level selection/Restart" unique_id=1595077396]
+[node name="toMain" type="TextureButton" parent="Menu2" unique_id=1595077396]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -145.75
-offset_top = 133.0
-offset_right = 144.25
-offset_bottom = 208.0
+offset_left = -388.0
+offset_top = -94.0
+offset_right = -98.0
+offset_bottom = -19.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
@@ -113,16 +134,26 @@ ignore_texture_size = true
 stretch_mode = 0
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu2/Level selection/Restart/toMain" unique_id=1853159569]
-position = Vector2(145.99998, 37.00001)
+[node name="MainMenu_txt" type="Label" parent="Menu2/toMain" unique_id=957429921]
+layout_mode = 0
+offset_left = 1.0000191
+offset_right = 431.7999
+offset_bottom = 140.66663
 scale = Vector2(0.6685238, 0.5454552)
-texture = ExtResource("8_oqno0")
+theme_override_colors/font_color = Color(0.02745098, 0.003921569, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("8_4bpax")
+theme_override_font_sizes/font_size = 50
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Sprite2D" type="Sprite2D" parent="Menu2/Level selection" unique_id=2064654873]
-position = Vector2(145.99998, 36.000004)
-scale = Vector2(0.6685238, 0.5882359)
-texture = ExtResource("6_xtdvl")
+[node name="ResultsCard" parent="Menu2" unique_id=1614733240 instance=ExtResource("7_qakgl")]
+layout_mode = 0
+offset_left = 629.0
+offset_top = 36.0
+offset_right = 1131.0
+offset_bottom = 646.0
 
 [connection signal="pressed" from="Menu2/Level selection" to="Menu2" method="_on_level_selection_pressed"]
-[connection signal="pressed" from="Menu2/Level selection/Restart" to="." method="_on_restart_pressed"]
-[connection signal="pressed" from="Menu2/Level selection/Restart/toMain" to="Menu2" method="_on_to_main_pressed"]
+[connection signal="pressed" from="Menu2/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Menu2/toMain" to="Menu2" method="_on_to_main_pressed"]
