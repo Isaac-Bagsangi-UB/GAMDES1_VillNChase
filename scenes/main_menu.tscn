@@ -2,14 +2,14 @@
 
 [ext_resource type="Script" uid="uid://c1ymm0bq2q763" path="res://codes/main_menu.gd" id="1_l6cm7"]
 [ext_resource type="AudioStream" uid="uid://cg8jrpm8e4y6d" path="res://Assets/Final/GameCleared.wav" id="2_ekxnf"]
-[ext_resource type="Texture2D" uid="uid://bdopxsgv1pj1i" path="res://Custom assets/main_menu.png" id="3_8ln24"]
-[ext_resource type="Texture2D" uid="uid://csoty8ydmnm0u" path="res://Custom assets/Menu_Title.png" id="3_rtw2f"]
-[ext_resource type="Texture2D" uid="uid://dvr2uxqb71jub" path="res://Custom assets/Menu_Title2.png" id="4_oa1go"]
+[ext_resource type="Texture2D" uid="uid://by0b8k5ofoytc" path="res://vill n chase poster.png" id="2_flqon"]
+[ext_resource type="Texture2D" uid="uid://duqv2k133468n" path="res://vill n chase logo deluxe brighter days ahead.png" id="3_5dd4i"]
 [ext_resource type="Script" uid="uid://cauogrxymu7n4" path="res://codes/mainmenu_title.gd" id="4_rtw2f"]
-[ext_resource type="Script" uid="uid://c6p6jq0dvyg2" path="res://codes/mainmenu_title_2.gd" id="6_oa1go"]
 [ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="7_jk1qb"]
 [ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="8_5dd4i"]
 [ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="9_flqon"]
+[ext_resource type="Texture2D" uid="uid://hom3k07qlccq" path="res://chezwez logo.png" id="11_lgwnu"]
+[ext_resource type="Script" uid="uid://ecbk8hr4lck8" path="res://scenes/texture_rect.gd" id="12_flqon"]
 [ext_resource type="PackedScene" uid="uid://1xbcnhb6qyal" path="res://scenes/volume.tscn" id="12_rcqid"]
 [ext_resource type="PackedScene" uid="uid://54hm0itp47l0" path="res://scenes/fullscreen_button.tscn" id="13_1ajci"]
 
@@ -20,38 +20,25 @@ script = ExtResource("1_l6cm7")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -645.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("3_8ln24")
+texture = ExtResource("2_flqon")
 expand_mode = 1
 
 [node name="mainmenu_title" type="TextureRect" parent="." unique_id=1779977048]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -294.0
-offset_top = 42.0
-offset_right = 293.5
-offset_bottom = 238.0
+offset_left = -272.0
+offset_top = 32.0
+offset_right = 255.0
+offset_bottom = 444.0
 grow_horizontal = 2
 size_flags_horizontal = 4
-texture = ExtResource("3_rtw2f")
+texture = ExtResource("3_5dd4i")
 expand_mode = 1
 script = ExtResource("4_rtw2f")
-
-[node name="mainmenu_title2" type="TextureRect" parent="." unique_id=1192864480]
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -275.0
-offset_top = 261.0
-offset_right = 275.0
-offset_bottom = 324.0
-grow_horizontal = 2
-size_flags_horizontal = 4
-texture = ExtResource("4_oa1go")
-expand_mode = 1
-script = ExtResource("6_oa1go")
 
 [node name="start" type="TextureButton" parent="." unique_id=1246683231]
 anchors_preset = 5
@@ -68,6 +55,7 @@ texture_normal = ExtResource("7_jk1qb")
 texture_hover = ExtResource("8_5dd4i")
 ignore_texture_size = true
 stretch_mode = 0
+metadata/_edit_group_ = true
 
 [node name="Start_txt" type="Label" parent="start" unique_id=1606824377]
 layout_mode = 0
@@ -89,10 +77,10 @@ stream = ExtResource("2_ekxnf")
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -105.0
-offset_top = 535.0
-offset_right = 105.0
-offset_bottom = 584.0
+offset_left = -104.0
+offset_top = 464.0
+offset_right = 106.0
+offset_bottom = 513.0
 grow_horizontal = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
@@ -100,6 +88,7 @@ texture_normal = ExtResource("7_jk1qb")
 texture_hover = ExtResource("8_5dd4i")
 ignore_texture_size = true
 stretch_mode = 0
+metadata/_edit_group_ = true
 
 [node name="Quit_txt" type="Label" parent="exit" unique_id=1002647780]
 layout_mode = 0
@@ -129,6 +118,15 @@ offset_left = 88.0
 offset_top = 42.0
 offset_right = 127.0
 offset_bottom = 80.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1184411025]
+offset_left = 1024.0
+offset_top = 552.0
+offset_right = 1144.0
+offset_bottom = 648.0
+texture = ExtResource("11_lgwnu")
+expand_mode = 1
+script = ExtResource("12_flqon")
 
 [connection signal="pressed" from="start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]

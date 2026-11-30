@@ -11,7 +11,7 @@ func _ready():
 		b.disabled = true
 
 	tween = create_tween()
-	tween.tween_interval(4.0)  # initial wait
+	tween.tween_interval(2.0)  # initial wait
 	for i in buttons.size():
 		var t = tween if i == 0 else tween.parallel()
 		t.tween_property(buttons[i], "modulate:a", 1.0, 0.8).set_delay(i * 0.3)  # staggered
