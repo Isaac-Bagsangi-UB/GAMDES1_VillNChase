@@ -2,6 +2,7 @@ class_name SpeedPotion
 extends PickableItem
 
 const BLINK_TIME := 5.0 # seconds left when the Speed sprite starts blinking
+const SPEED_MULTIPLIER := 1.25
 
 func _init() -> void:
 	item_id = "speed"
@@ -9,7 +10,7 @@ func _init() -> void:
 func use() -> void:
 	var player := held_by
 	player.clear_slot()
-	player.speed_mult = 2.0
+	player.speed_mult = SPEED_MULTIPLIER
 	var effect_sprite: CanvasItem = player.get_node("Speed")
 	effect_sprite.modulate.a = 1.0
 	effect_sprite.visible = true

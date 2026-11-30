@@ -96,6 +96,7 @@ func switch_item() -> void:
 
 
 func _ready():
+	ScoreTracker.reset()
 	# DIFFICULTY: set the hearts from the chosen difficulty
 	health = GameSettings.get_hearts()
 	# ▼▼▼ ADDED ▼▼▼
@@ -199,7 +200,8 @@ func movement(delta):
 			$AnimatedSprite2D.stop()
 
 func gravity(delta):
-		# Add the gravity.
+	if is_on_ceiling():
+		velocity.y = 0.0
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 		velocity.y += 30

@@ -7,13 +7,13 @@ func _init() -> void:
 
 
 func use() -> void:
-	if held_by.health > 0 and held_by.health < 10:
-		if held_by.health == 9:
-			held_by.health += 1
-		else:
-			held_by.health += 2
+	if held_by.health > 0 and held_by.health < held_by.max_hearts:
+		held_by.health = min(held_by.health + 2, held_by.max_hearts)
 		held_by.update_hearts()
 		held_by.clear_slot()
+		hide()
+		set_process(false)
 		$DrinkPotion.play()
 		print(held_by.health)
+		await $DrinkPotion.finished
 		queue_free()

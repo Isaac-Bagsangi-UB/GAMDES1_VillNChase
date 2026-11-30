@@ -42,7 +42,7 @@ max_health = 2
 SPEED = 75.0
 health = 2
 komsg = "buff police got knocked out"
-damage = 3
+damage = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1349167258]
 position = Vector2(-4.7683716e-07, -1.1920929e-07)

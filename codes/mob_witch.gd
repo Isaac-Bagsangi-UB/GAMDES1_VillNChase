@@ -14,6 +14,8 @@ func _physics_process(delta):
 
 
 func petrify(body):
+	if body.immune:
+		return
 	player = body
 	if player.health > 10:
 		pass

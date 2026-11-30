@@ -1,10 +1,10 @@
 extends Node
 # Autoload this as "ScoreTracker"
 
-# score = points per mob knocked down + hearts left + seconds left
+# score = points per mob knocked down + hearts left + fraction of level time left
 const MOB_POINTS := {"fast_boy": 20, "witch": 10, "buff_police": 40}
-const POINTS_PER_HEART := 100
-const POINTS_PER_SECOND := 2
+const MAX_HEART_POINTS := 1000
+const MAX_TIME_POINTS := 1200
 
 const SAVE_PATH := "user://best_scores.json"
 
@@ -49,7 +49,9 @@ func get_time_left() -> float:
 
 # ---------------------------------------------------------- score
 func get_score() -> int:
-	var total := get_time_left() * POINTS_PER_SECOND + get_hearts() * POINTS_PER_HEART
+	var time_ratio := clampf(get_time_left() / GameSettings.get_time_limit(), 0.0, 1.0)
+	var heart_ratio := clampf(float(get_hearts()) / GameSettings.get_hearts(), 0.0, 1.0)
+	var total := time_ratio * MAX_TIME_POINTS + heart_ratio * MAX_HEART_POINTS
 	for mob in knocked_down:
 		total += knocked_down[mob] * MOB_POINTS.get(mob, 0)
 	return ceili(total)
