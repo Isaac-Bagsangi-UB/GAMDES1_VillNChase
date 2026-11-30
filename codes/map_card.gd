@@ -74,6 +74,7 @@ func _refresh_checks() -> void:
 func _on_action_pressed() -> void:
 	if not _difficulty_chosen:
 		return
+	MenuMusic.stop_menu_music()
 	get_tree().change_scene_to_file(level)
 
 

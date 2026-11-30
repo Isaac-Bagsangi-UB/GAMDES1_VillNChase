@@ -123,15 +123,22 @@ tabs_visible = false
 [node name="MapCard" parent="HBox/Cards" unique_id=1256599166 instance=ExtResource("1_3shnc")]
 layout_mode = 2
 level = "uid://cd0fw0qlidsxm"
-title = "MAP1"
+title = "Escape 101"
 metadata/_tab_index = 0
 
 [node name="MapCard2" parent="HBox/Cards" unique_id=51626290 instance=ExtResource("1_3shnc")]
 visible = false
 layout_mode = 2
 level = "uid://nsuvgmeb15ys"
-title = "MAP2"
+title = "Stage 1"
 metadata/_tab_index = 1
+
+[node name="MapCard3" parent="HBox/Cards" unique_id=1178255559 instance=ExtResource("1_3shnc")]
+visible = false
+layout_mode = 2
+level = "res://scenes/map_b.tscn"
+title = "Stage 2"
+metadata/_tab_index = 2
 
 [node name="RightButton" type="TextureButton" parent="HBox" unique_id=1621342104]
 custom_minimum_size = Vector2(64, 96)

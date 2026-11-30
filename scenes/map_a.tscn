@@ -2633,7 +2633,6 @@ pattern_0 = SubResource("TileMapPattern_j7rik")
 script = ExtResource("1_wwdi7")
 
 [node name="PauseMenu" parent="." unique_id=812656376 instance=ExtResource("2_ajbeg")]
-visible = false
 
 [node name="MainMenu" parent="." unique_id=1169452440 instance=ExtResource("3_ilxvj")]
 visible = false

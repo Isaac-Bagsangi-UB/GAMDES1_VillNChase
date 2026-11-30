@@ -112,11 +112,13 @@ zoom = Vector2(1.5, 1.5)
 
 [node name="Countdown" type="Label" parent="Camera2D" unique_id=1942529001]
 process_mode = 3
-offset_left = 144.0
-offset_top = -80.0
-offset_right = 217.0
-offset_bottom = -40.0
+offset_left = 136.0
+offset_top = -76.0
+offset_right = 209.0
+offset_bottom = -36.0
 scale = Vector2(0.5, 0.5)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
 theme_override_fonts/font = ExtResource("11_fulsm")
 theme_override_font_sizes/font_size = 32
 text = "180"

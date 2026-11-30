@@ -13,6 +13,7 @@ var tween: Tween
 var skipped := false
 
 func _ready():
+	MenuMusic.play_menu_music()
 	for b in buttons:
 		b.modulate.a = 0.0
 		b.disabled = true
@@ -28,7 +29,7 @@ func _ready():
 
 	tween = create_tween()
 	tween.tween_property(splash_logo, "modulate:a", 1.0, SPLASH_FADE_DURATION)
-	tween.tween_interval(3)
+	tween.tween_interval(1)
 	tween.tween_property(splash_logo, "modulate:a", 0.0, SPLASH_FADE_DURATION)
 	tween.tween_callback(Callable(self, "_hide_splash_logo"))
 	tween.tween_property(main_title, "modulate:a", 1.0, FADE_DURATION)

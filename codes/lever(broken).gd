@@ -42,7 +42,7 @@ func _on_body_exited(body: Node2D) -> void:
 		$state.visible = false
 
 func _unhandled_input(event: InputEvent) -> void:
-	if player_in_range and event.is_action_pressed("interact"):
+	if player_in_range and (event.is_action_pressed("interact") or event.is_action_pressed("use")):
 		if not fixed:
 			if player_body.holding == required_item:
 				_repair()
