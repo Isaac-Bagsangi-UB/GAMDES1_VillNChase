@@ -12,7 +12,7 @@
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uqdht"]
 
 [sub_resource type="Gradient" id="Gradient_oeoav"]
-colors = PackedColorArray(0.55, 0.7, 0.35, 1, 0.3, 0.45, 0.2, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="gradtex"]
 gradient = SubResource("Gradient_oeoav")

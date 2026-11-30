@@ -68,7 +68,7 @@ func _all_levers_on() -> bool:
 	return true
 
 func _unhandled_input(event: InputEvent) -> void:
-	if player_in_range and event.is_action_pressed("interact"):
+	if player_in_range and (event.is_action_pressed("interact") or event.is_action_pressed("use")):
 		if _can_unlock():
 			if unlock_method == "key":
 				if not unlocked:

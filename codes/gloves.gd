@@ -31,10 +31,13 @@ func on_frame_changed(player) -> void:
 
 	var landed := false
 	for body in player.get_node("PunchHitbox").get_overlapping_bodies():
-		if body != player and body.has_method("take_damage"):
-			body.take_damage(1)
-			player.get_node("HitEnemy").play()
-			landed = true
+		if body == player or not body.has_method("take_damage"):
+			continue
+		if body.get("knocked_out") == true:
+			continue
+		body.take_damage(1)
+		player.get_node("HitEnemy").play()
+		landed = true
 
 	if landed:
 		durability -= 1

@@ -13,6 +13,7 @@ script = ExtResource("1_c7mer")
 metadata/_edit_group_ = true
 
 [node name="GameCleared" type="AudioStreamPlayer" parent="." unique_id=18403787]
+process_mode = 3
 stream = ExtResource("8_rtnw0")
 
 [node name="DoorLocked" type="AudioStreamPlayer" parent="." unique_id=1717926297]

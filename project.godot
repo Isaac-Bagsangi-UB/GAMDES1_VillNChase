@@ -19,6 +19,7 @@ config/icon="res://Custom assets/icon.svg"
 
 GameSettings="*uid://clnqjyys6g6q6"
 ScoreTracker="*uid://x3ajl1juhqfd"
+MenuMusic="*res://codes/menu_music.gd"
 
 [display]
 
@@ -85,4 +86,3 @@ use={
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
-environment/defaults/default_clear_color=Color(0, 0, 0, 1)

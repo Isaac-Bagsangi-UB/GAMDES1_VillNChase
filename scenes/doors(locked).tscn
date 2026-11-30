@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bmqxtb6xd26ii" path="res://Custom assets/blue door.png" id="3_jgo5m"]
 [ext_resource type="Texture2D" uid="uid://8krr8jv7u3uh" path="res://Custom assets/yellow door.png" id="4_2e52i"]
 [ext_resource type="Texture2D" uid="uid://d11okefo274td" path="res://Custom assets/green door.png" id="5_p5wko"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="11_5rt5n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cc7sy"]
 size = Vector2(48.25, 75)
@@ -53,6 +54,9 @@ offset_left = -28.0
 offset_top = -59.0
 offset_right = 27.0
 offset_bottom = -36.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("11_5rt5n")
 text = "Locked"
 
 [node name="door1" type="Area2D" parent="." unique_id=1224784284]
@@ -84,6 +88,9 @@ offset_left = -28.0
 offset_top = -59.0
 offset_right = 27.0
 offset_bottom = -36.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("11_5rt5n")
 text = "Locked"
 
 [connection signal="body_entered" from="door2" to="door2" method="_on_body_entered"]
