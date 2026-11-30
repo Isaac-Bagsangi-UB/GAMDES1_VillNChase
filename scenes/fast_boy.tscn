@@ -44,7 +44,7 @@ script = ExtResource("1_iq38r")
 SPEED = 200.0
 komsg = "fast boy is knocked out"
 awakemsg = "fast boy is awake"
-damage = 2
+damage = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1349167258]
 position = Vector2(0, -6)

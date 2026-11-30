@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://4mdml28yss7v" path="res://Assets/Final/HitEnemy.wav" id="7_hitenemy"]
 [ext_resource type="Texture2D" uid="uid://djkp3meuo8pqb" path="res://Custom assets/vill polymorphed.png" id="8_d2wvv"]
 [ext_resource type="Texture2D" uid="uid://cnjibc05p0eim" path="res://Custom assets/vill dead.png" id="8_qfm1y"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="11_fulsm"]
 [ext_resource type="Texture2D" uid="uid://cx7txvij5ryx6" path="res://Custom assets/items used.png" id="12_f1ej7"]
 [ext_resource type="Texture2D" uid="uid://dlpre1unkglgs" path="res://Custom assets/heart.png" id="13_f1ej7"]
 [ext_resource type="Texture2D" uid="uid://c3iixojaqsoce" path="res://Custom assets/items free.png" id="13_oprun"]
@@ -111,11 +112,13 @@ zoom = Vector2(1.5, 1.5)
 
 [node name="Countdown" type="Label" parent="Camera2D" unique_id=1942529001]
 process_mode = 3
-offset_left = 168.0
-offset_top = -82.5
-offset_right = 198.0
-offset_bottom = -59.5
+offset_left = 144.0
+offset_top = -80.0
+offset_right = 217.0
+offset_bottom = -40.0
 scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("11_fulsm")
+theme_override_font_sizes/font_size = 32
 text = "180"
 script = ExtResource("6_tuyoq")
 
@@ -142,8 +145,8 @@ texture = ExtResource("13_oprun")
 [node name="Sprite2D" type="Sprite2D" parent="Camera2D" unique_id=915764218]
 
 [node name="Health" type="Sprite2D" parent="Camera2D" unique_id=1979775475]
-position = Vector2(72, -90.5)
-scale = Vector2(0.18749964, 0.24218751)
+position = Vector2(16, -88)
+scale = Vector2(0.28124982, 0.28515622)
 texture = ExtResource("13_f1ej7")
 metadata/_edit_group_ = true
 
