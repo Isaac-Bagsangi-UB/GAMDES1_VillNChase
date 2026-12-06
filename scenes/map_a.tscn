@@ -2,12 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bqe2p1l3qg7kt" path="res://codes/tutorial.gd" id="1_wwdi7"]
 [ext_resource type="PackedScene" uid="uid://cwqkfld1er6xh" path="res://scenes/pause_menu.tscn" id="2_ajbeg"]
-[ext_resource type="PackedScene" uid="uid://blpd30li15upp" path="res://scenes/main_menu.tscn" id="3_ilxvj"]
-[ext_resource type="Texture2D" uid="uid://co4kahlvr04wo" path="res://Assets/Final/16x16_SpriteSheet.png" id="4_v1lng"]
-[ext_resource type="Texture2D" uid="uid://bw2jedtx3wp6p" path="res://Assets/Final/Tiles.png" id="5_7fe81"]
+[ext_resource type="Texture2D" uid="uid://co4kahlvr04wo" path="res://Assets/images/16x16_SpriteSheet.png" id="4_v1lng"]
+[ext_resource type="Texture2D" uid="uid://bw2jedtx3wp6p" path="res://Assets/images/Tiles.png" id="5_7fe81"]
 [ext_resource type="PackedScene" uid="uid://iw4o3j1f4rb5" path="res://scenes/player.tscn" id="6_da3xa"]
 [ext_resource type="PackedScene" uid="uid://4e5g0hnpsrjg" path="res://scenes/spike.tscn" id="7_ajbeg"]
-[ext_resource type="AudioStream" uid="uid://dwed2pijdyv37" path="res://Assets/Final/BackgroundMusic.mp3" id="8_ilxvj"]
+[ext_resource type="AudioStream" uid="uid://dwed2pijdyv37" path="res://Assets/audio/BackgroundMusic.mp3" id="8_ilxvj"]
 [ext_resource type="PackedScene" uid="uid://7deoh7y4ds6w" path="res://scenes/doors(locked).tscn" id="9_7fe81"]
 [ext_resource type="PackedScene" uid="uid://8k6ljf473lt1" path="res://scenes/key.tscn" id="10_da3xa"]
 [ext_resource type="PackedScene" uid="uid://bp4yetgaw0p5l" path="res://scenes/immunity_potion.tscn" id="11_da3xa"]
@@ -2633,9 +2632,6 @@ pattern_0 = SubResource("TileMapPattern_j7rik")
 script = ExtResource("1_wwdi7")
 
 [node name="PauseMenu" parent="." unique_id=812656376 instance=ExtResource("2_ajbeg")]
-
-[node name="MainMenu" parent="." unique_id=1169452440 instance=ExtResource("3_ilxvj")]
-visible = false
 
 [node name="TileMap" type="TileMap" parent="." unique_id=602681095]
 tile_set = SubResource("TileSet_jgsu7")

@@ -5,6 +5,7 @@ var is_on := false
 var player_in_range := false
 
 func _ready() -> void:
+	add_to_group("interactable") # lets the player show the "F - Interact" prompt
 	if not body_entered.is_connected(_on_body_entered):
 		body_entered.connect(_on_body_entered)
 	if not body_exited.is_connected(_on_body_exited):
@@ -25,7 +26,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		$UnlockDoor.play()
 		if is_on == true:
 			print("lever is activated")
-			$Sprite2D.texture = load("res://Custom assets/LeverOn.png")
+			$Sprite2D.texture = load("res://Assets/images/LeverOn.png")
 		if is_on == false:
 			print("lever is disabled")
-			$Sprite2D.texture = load("res://Custom assets/LeverOff.png")
+			$Sprite2D.texture = load("res://Assets/images/LeverOff.png")

@@ -5,8 +5,6 @@ extends CharacterBody2D
 @export var feet_offset := Vector2(0, 40)
 @export var gravity := 980.0
 
-static var last_pickup_frame := -1 # shared by all items
-
 var held_by: Node2D = null
 var player_body: Node2D = null
 var world_scale := global_scale 
@@ -19,10 +17,15 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if "holding" in body:
 		player_body = body
+		# the player decides which item to pick up (nearest one) when F is pressed
+		if body.has_method("register_item"):
+			body.register_item(self)
 
 
 func _on_body_exited(body: Node2D) -> void:
 	if body == player_body:
+		if body.has_method("unregister_item"):
+			body.unregister_item(self)
 		player_body = null
 
 
@@ -41,20 +44,18 @@ func _process(_delta: float) -> void:
 			drop()
 		elif Input.is_action_just_pressed("use"):
 			use()
-	if Input.is_action_just_pressed("interact"):
-		pickup()
+
+# (picking up is handled by the player: F picks up the nearest item, see player.gd)
 
 
 func pickup() -> void:
 	var player := player_body
 	if player == null:
 		return
-	if last_pickup_frame == Engine.get_process_frames():
-		return # another item was already picked up this frame
 	var index: int = player.get_free_slot() #finding slots
 	if index == -1:
 		return # no free slot, can't pick up
-	last_pickup_frame = Engine.get_process_frames() # claim this frame
+	player.unregister_item(self)
 	player_body = null
 	held_by = player
 	player.set_slot(self, index) # nireregister yung item sa slot (also sets player.holding if it's the active slot)

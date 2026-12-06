@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://lxawa7xpd53v"]
 
 [ext_resource type="Script" uid="uid://c08v1glyb0836" path="res://codes/lever(broken).gd" id="1_e272g"]
-[ext_resource type="AudioStream" uid="uid://b0eokf3nm626" path="res://Assets/Final/UnlockDoor.wav" id="2_hfikr"]
-[ext_resource type="AudioStream" uid="uid://byj6nl5wmcxqk" path="res://Assets/Final/DoorLocked.mp3" id="3_cjkpd"]
-[ext_resource type="Texture2D" uid="uid://dyvu1hepy7qno" path="res://Custom assets/LeverBroken A.png" id="4_cjkpd"]
-[ext_resource type="Texture2D" uid="uid://bqhy338gu8erl" path="res://Custom assets/LeverBroken B.png" id="5_wfyc5"]
-[ext_resource type="Texture2D" uid="uid://bx6kpk2oic441" path="res://Custom assets/LeverBroken C.png" id="6_d5hja"]
-[ext_resource type="Texture2D" uid="uid://c88vic3b84u6k" path="res://Custom assets/LeverOff.png" id="7_wfyc5"]
+[ext_resource type="AudioStream" uid="uid://b0eokf3nm626" path="res://Assets/audio/UnlockDoor.wav" id="2_hfikr"]
+[ext_resource type="AudioStream" uid="uid://byj6nl5wmcxqk" path="res://Assets/audio/DoorLocked.mp3" id="3_cjkpd"]
+[ext_resource type="Texture2D" uid="uid://dyvu1hepy7qno" path="res://Assets/images/LeverBroken A.png" id="4_cjkpd"]
+[ext_resource type="Texture2D" uid="uid://bqhy338gu8erl" path="res://Assets/images/LeverBroken B.png" id="5_wfyc5"]
+[ext_resource type="Texture2D" uid="uid://bx6kpk2oic441" path="res://Assets/images/LeverBroken C.png" id="6_d5hja"]
+[ext_resource type="Texture2D" uid="uid://c88vic3b84u6k" path="res://Assets/images/LeverOff.png" id="7_wfyc5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2427a"]
 size = Vector2(33, 31)

@@ -36,6 +36,7 @@ func KnockOut() -> void:
 	rotation_degrees = 90
 	sprite.global_rotation = 0
 	$"mob collision".set_deferred("monitoring", false)
+	$"mob collision".hide_range() # no range circle on a knocked-out witch
 	sprite.play("knocked_out")
 	set_collision_layer_value(1, false)
 	set_collision_layer_value(8, true)
