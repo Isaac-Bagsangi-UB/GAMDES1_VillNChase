@@ -70,7 +70,7 @@ height = 46.0
 size = Vector2(31, 45)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5102b"]
-size = Vector2(79.5, 67)
+size = Vector2(119.5, 102)
 
 [node name="Player" type="CharacterBody2D" unique_id=786789734 groups=["Player"]]
 script = ExtResource("1_onrkg")
@@ -210,7 +210,7 @@ collision_layer = 7
 collision_mask = 7
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PunchHitbox" unique_id=1288256830]
-position = Vector2(24.25, 36.5)
+position = Vector2(44.25, 19)
 shape = SubResource("RectangleShape2D_5102b")
 
 [node name="Immunity" type="Sprite2D" parent="." unique_id=1644586239]
