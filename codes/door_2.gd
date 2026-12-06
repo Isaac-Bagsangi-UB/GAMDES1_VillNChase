@@ -5,9 +5,6 @@ extends Area2D
 var player_in_range := false
 var player_body: Node2D
 
-func _ready() -> void:
-	add_to_group("interactable") # lets the player show the "F - Interact" prompt
-
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = true

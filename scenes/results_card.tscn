@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bb7yhkfby1ctr"]
 
 [ext_resource type="Script" uid="uid://coewu5uxoquoy" path="res://codes/results_card.gd" id="1_script"]
-[ext_resource type="Texture2D" uid="uid://dlqg0d3hnx6fc" path="res://Assets/images/tutorial_card.png" id="2_card"]
-[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://Assets/fonts/slkscr.ttf" id="3_gshvx"]
+[ext_resource type="Texture2D" uid="uid://dlqg0d3hnx6fc" path="res://Custom assets/tutorial_card.png" id="2_card"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="3_gshvx"]
 
 [sub_resource type="Theme" id="Theme_results"]
 default_font_size = 24

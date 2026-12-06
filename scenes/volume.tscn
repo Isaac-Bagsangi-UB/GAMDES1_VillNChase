@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://1xbcnhb6qyal"]
 
-[ext_resource type="Texture2D" uid="uid://c7a3fho0epgay" path="res://Assets/images/vol on.png" id="1_wvjlw"]
-[ext_resource type="Texture2D" uid="uid://cvvkgr4b5dvo8" path="res://Assets/images/vol off.png" id="2_xvi8a"]
+[ext_resource type="Texture2D" uid="uid://c7a3fho0epgay" path="res://Custom assets/vol on.png" id="1_wvjlw"]
+[ext_resource type="Texture2D" uid="uid://cvvkgr4b5dvo8" path="res://Custom assets/vol off.png" id="2_xvi8a"]
 [ext_resource type="Script" uid="uid://dso5ek8mi4w83" path="res://codes/volume.gd" id="3_w60lv"]
 
 [node name="volume" type="TextureButton" unique_id=1820142734]

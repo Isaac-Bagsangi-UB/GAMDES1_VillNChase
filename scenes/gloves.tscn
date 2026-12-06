@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://cb0kri3uxrio3"]
 
 [ext_resource type="Script" uid="uid://bcvon0ugucg51" path="res://codes/gloves.gd" id="1_p187j"]
-[ext_resource type="Texture2D" uid="uid://chjbwgr1o4e1o" path="res://Assets/images/boxing gloves.png" id="2_p187j"]
+[ext_resource type="Texture2D" uid="uid://chjbwgr1o4e1o" path="res://Custom assets/boxing gloves.png" id="2_p187j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uqdht"]
 size = Vector2(27, 27)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7ksya"]
-size = Vector2(26, 26)
+size = Vector2(40, 40)
 
 [node name="Gloves" type="CharacterBody2D" unique_id=1376615262]
 collision_layer = 128

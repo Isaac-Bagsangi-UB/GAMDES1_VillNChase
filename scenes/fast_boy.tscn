@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bfnjta68rmn8s"]
 
 [ext_resource type="Script" uid="uid://d12e3tjjp2ujn" path="res://codes/fast_boy.gd" id="1_iq38r"]
-[ext_resource type="Texture2D" uid="uid://dit8d4mwlja3k" path="res://Assets/images/ninja walk1.png" id="2_74mxo"]
-[ext_resource type="Texture2D" uid="uid://r58o5rgm47go" path="res://Assets/images/ninja.png" id="2_iq38r"]
-[ext_resource type="Texture2D" uid="uid://bigrtd572axee" path="res://Assets/images/ninja dead.png" id="3_4g52c"]
-[ext_resource type="Texture2D" uid="uid://cao41sa87tcyr" path="res://Assets/images/ninja walk3.png" id="4_dtvl3"]
+[ext_resource type="Texture2D" uid="uid://dit8d4mwlja3k" path="res://Custom assets/ninja walk1.png" id="2_74mxo"]
+[ext_resource type="Texture2D" uid="uid://r58o5rgm47go" path="res://Custom assets/ninja.png" id="2_iq38r"]
+[ext_resource type="Texture2D" uid="uid://bigrtd572axee" path="res://Custom assets/ninja dead.png" id="3_4g52c"]
+[ext_resource type="Texture2D" uid="uid://cao41sa87tcyr" path="res://Custom assets/ninja walk3.png" id="4_dtvl3"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_uqdht"]
 animations = [{

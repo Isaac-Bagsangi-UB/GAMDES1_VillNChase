@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cwqkfld1er6xh" path="res://scenes/pause_menu.tscn" id="2_ajbeg"]
 [ext_resource type="PackedScene" uid="uid://iw4o3j1f4rb5" path="res://scenes/player.tscn" id="6_da3xa"]
 [ext_resource type="PackedScene" uid="uid://4e5g0hnpsrjg" path="res://scenes/spike.tscn" id="7_ajbeg"]
-[ext_resource type="AudioStream" uid="uid://dwed2pijdyv37" path="res://Assets/audio/BackgroundMusic.mp3" id="8_ilxvj"]
+[ext_resource type="AudioStream" uid="uid://dwed2pijdyv37" path="res://Assets/Final/BackgroundMusic.mp3" id="8_ilxvj"]
 [ext_resource type="PackedScene" uid="uid://7deoh7y4ds6w" path="res://scenes/doors(locked).tscn" id="9_7fe81"]
 [ext_resource type="PackedScene" uid="uid://8k6ljf473lt1" path="res://scenes/key.tscn" id="10_da3xa"]
 [ext_resource type="PackedScene" uid="uid://bp4yetgaw0p5l" path="res://scenes/immunity_potion.tscn" id="11_da3xa"]

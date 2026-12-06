@@ -1,7 +1,7 @@
 [gd_resource type="TileSet" format=3 uid="uid://bwqh3wsiwvysy"]
 
-[ext_resource type="Texture2D" uid="uid://co4kahlvr04wo" path="res://Assets/images/16x16_SpriteSheet.png" id="4_v1lng"]
-[ext_resource type="Texture2D" uid="uid://bw2jedtx3wp6p" path="res://Assets/images/Tiles.png" id="5_7fe81"]
+[ext_resource type="Texture2D" uid="uid://co4kahlvr04wo" path="res://Assets/Final/16x16_SpriteSheet.png" id="4_v1lng"]
+[ext_resource type="Texture2D" uid="uid://bw2jedtx3wp6p" path="res://Assets/Final/Tiles.png" id="5_7fe81"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_j7rik"]
 tile_data = PackedInt32Array(0, 524288, 3, 65536, 786432, 3)

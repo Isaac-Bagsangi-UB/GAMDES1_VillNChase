@@ -9,7 +9,7 @@ func _init() -> void:
 func use() -> void:
 	var player := held_by
 	player.clear_slot()
-	player.immune = true # blocks damage and knockback (the hit sound / blink still play)
+	player.immune = true # player still gets knocked back, but health/hearts don't change
 	var effect_sprite: CanvasItem = player.get_node("Immunity")
 	effect_sprite.modulate.a = 1.0
 	effect_sprite.visible = true

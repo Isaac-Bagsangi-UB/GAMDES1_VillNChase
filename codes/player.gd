@@ -9,8 +9,8 @@ var knockback_time = 0.0
 var is_punching := false
 var immune := false # IMMUNITY: set by the immunity potion, blocks all damage
 var blink_tween : Tween # BLINK: the tween that blinks the player during invincible time
-var heart_loss = preload("res://Assets/images/heart loss.png")
-var heart_full = preload("res://Assets/images/heart.png")
+var heart_loss = preload("res://Custom assets/heart loss.png")
+var heart_full = preload("res://Custom assets/heart.png")
 var coyote_timer := 0.0
 @onready var hearts := [
 	$Camera2D/Health, $Camera2D/Health/Health2, $Camera2D/Health/Health3,
@@ -55,63 +55,6 @@ func _physics_process(delta: float) -> void:
 
 	if Input.is_action_just_pressed("switch_item"):
 		switch_item()
-	elif Input.is_action_just_pressed("slot_1"):
-		select_slot(0)
-	elif Input.is_action_just_pressed("slot_2"):
-		select_slot(1)
-
-
-# ---------------------------------------------------------------------------
-# PICKUP / INTERACT
-# F picks up the nearest item in range first. Only if there is nothing to pick
-# up (or the inventory is full) does F fall through to levers, doors and the exit.
-# ---------------------------------------------------------------------------
-var nearby_items: Array = []  # PickableItems whose pickup area overlaps the player
-
-func register_item(item) -> void:
-	if not nearby_items.has(item):
-		nearby_items.append(item)
-
-func unregister_item(item) -> void:
-	nearby_items.erase(item)
-
-func nearest_pickable():
-	var best = null
-	var best_dist := INF
-	for item in nearby_items:
-		if not is_instance_valid(item) or item.held_by != null:
-			continue
-		var d := global_position.distance_squared_to(item.global_position)
-		if d < best_dist:
-			best_dist = d
-			best = item
-	return best
-
-func interactable_in_range() -> bool:
-	for node in get_tree().get_nodes_in_group("interactable"):
-		if node.get("player_in_range") == true:
-			return true
-	return false
-
-# _input runs before every _unhandled_input, so when we pick something up we mark
-# the press as handled and the levers / doors / exit never see the same F press.
-func _input(event: InputEvent) -> void:
-	if dead or not event.is_action_pressed("interact"):
-		return
-	var item = nearest_pickable()
-	if item != null and get_free_slot() != -1:
-		item.pickup()
-		get_viewport().set_input_as_handled()
-
-func _process(_delta: float) -> void:
-	var text := ""
-	if not dead:
-		if nearest_pickable() != null:
-			text = "F - Pick up" if get_free_slot() != -1 else "Inventory full"
-		elif interactable_in_range():
-			text = "F - Interact"
-	$PickupPrompt.text = text
-	$PickupPrompt.visible = text != ""
 
 
 func get_free_slot() -> int:
@@ -133,13 +76,6 @@ func clear_slot() -> void: # called by an item when it is dropped or used up
 
 func is_active(item) -> bool:
 	return slots[active_slot] == item
-
-# jump straight to a slot (keys 1 / 2); does nothing if it's already the active one
-func select_slot(index: int) -> void:
-	if index == active_slot or index < 0 or index >= slots.size():
-		return
-	switch_item() # with two slots, selecting the other slot is the same as switching
-
 
 func switch_item() -> void:
 	# can't switch mid-punch, otherwise the gloves stop getting frame events
@@ -188,13 +124,13 @@ func take_damage(damage:int, source_x = null):
 	if not $invincible_time.is_stopped():
 		return # ignore the hit
 	# IMMUNITY: While immune you still get hurt
-	# (sound, invincibility frames) but the hearts don't go down and you aren't knocked back
+	# (sound, knockback, invincibility frames) but the hearts don't go down
 	if not immune:
 		health -= damage
 	$Damaged.play() # SOUND: damaged
 	$invincible_time.start()
 	start_invincible_blink() # BLINK
-	if source_x != null and not immune: # check ng direction for knockback (skipped while immune)
+	if source_x != null: # check ng direction for knockback
 		var knock_dir = sign(global_position.x - source_x) #hinahanap ang source at nagbibigay ng direction para knockback
 		if knock_dir == 0: #pag nasa taas ka ng source
 			knock_dir = 1 #right knockback

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bw1187jx6riia"]
 
 [ext_resource type="Script" uid="uid://dc0awnn1cxwco" path="res://codes/lever.gd" id="1_qxmkn"]
-[ext_resource type="AudioStream" uid="uid://b0eokf3nm626" path="res://Assets/audio/UnlockDoor.wav" id="2_8di2w"]
-[ext_resource type="Texture2D" uid="uid://c88vic3b84u6k" path="res://Assets/images/LeverOff.png" id="3_qxmkn"]
+[ext_resource type="AudioStream" uid="uid://b0eokf3nm626" path="res://Assets/Final/UnlockDoor.wav" id="2_8di2w"]
+[ext_resource type="Texture2D" uid="uid://c88vic3b84u6k" path="res://Custom assets/LeverOff.png" id="3_qxmkn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2427a"]
 size = Vector2(33, 31)

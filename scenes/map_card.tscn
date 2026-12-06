@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://b7v14jco1xco2"]
 
 [ext_resource type="Script" uid="uid://bgno2w3afwjus" path="res://codes/map_card.gd" id="1_65fb1"]
-[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Assets/images/Button.png" id="2_p4c0f"]
-[ext_resource type="Texture2D" uid="uid://b8jibbir4clcb" path="res://Assets/images/card.png" id="2_sugqp"]
-[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Assets/images/Button Hover.png" id="3_h8jry"]
-[ext_resource type="Texture2D" uid="uid://dlaux3kpbh67v" path="res://Assets/images/crd btn unpressed.png" id="4_oeoav"]
-[ext_resource type="Texture2D" uid="uid://dcye5mljsqxgi" path="res://Assets/images/crd btn pressed.png" id="5_f4jp2"]
-[ext_resource type="Texture2D" uid="uid://dicl8rbllyjy4" path="res://Assets/images/check.png" id="5_oeoav"]
-[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://Assets/fonts/slkscr.ttf" id="12_oeoav"]
+[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="2_p4c0f"]
+[ext_resource type="Texture2D" uid="uid://b8jibbir4clcb" path="res://Custom assets/card.png" id="2_sugqp"]
+[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="3_h8jry"]
+[ext_resource type="Texture2D" uid="uid://dlaux3kpbh67v" path="res://Custom assets/crd btn unpressed.png" id="4_oeoav"]
+[ext_resource type="Texture2D" uid="uid://dcye5mljsqxgi" path="res://Custom assets/crd btn pressed.png" id="5_f4jp2"]
+[ext_resource type="Texture2D" uid="uid://dicl8rbllyjy4" path="res://Custom assets/check.png" id="5_oeoav"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="12_oeoav"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uqdht"]
 

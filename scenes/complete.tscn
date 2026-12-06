@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bthb6xcxeeocb" path="res://codes/death.gd" id="1_a7i64"]
 [ext_resource type="Script" uid="uid://crelg7b30ei0c" path="res://codes/complete_menu.gd" id="2_4bpax"]
-[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Assets/images/Button.png" id="4_b7qwe"]
-[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Assets/images/Button Hover.png" id="5_1l01k"]
-[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://Assets/fonts/slkscr.ttf" id="7_4bpax"]
+[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="4_b7qwe"]
+[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="5_1l01k"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="7_4bpax"]
 [ext_resource type="PackedScene" uid="uid://bb7yhkfby1ctr" path="res://scenes/results_card.tscn" id="7_qakgl"]
-[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://Assets/fonts/slkscrb.ttf" id="8_4bpax"]
+[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://fonts/slkscrb.ttf" id="8_4bpax"]
 
 [node name="Complete" type="CanvasLayer" unique_id=812656376]
 process_mode = 3

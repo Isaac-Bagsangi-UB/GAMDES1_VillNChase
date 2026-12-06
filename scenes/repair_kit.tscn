@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://dwad3ucws8jw5"]
 
 [ext_resource type="Script" uid="uid://hn3qu53u3ps7" path="res://codes/repair_kit.gd" id="1_gb01j"]
-[ext_resource type="Texture2D" uid="uid://bjt41serrmpio" path="res://Assets/images/tools.png" id="2_op20g"]
+[ext_resource type="Texture2D" uid="uid://bjt41serrmpio" path="res://Custom assets/tools.png" id="2_op20g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uqdht"]
 size = Vector2(29, 25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8on1t"]
-size = Vector2(26, 26)
+size = Vector2(40, 40)
 
 [node name="repair_kit" type="CharacterBody2D" unique_id=574852080]
 collision_layer = 128
