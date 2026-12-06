@@ -1,3 +1,7 @@
 .godot/
 Thumbs.db
 .DS_Store
+
+*.exe
+*.pck
+test.zip

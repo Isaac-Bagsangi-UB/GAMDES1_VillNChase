@@ -3,8 +3,8 @@ extends Area2D
 
 @export var required_item := "repair_kit"
 
-const TEX_ON = preload("res://Custom assets/LeverOn.png")
-const TEX_OFF = preload("res://Custom assets/LeverOff.png")
+const TEX_ON = preload("res://Assets/images/LeverOn.png")
+const TEX_OFF = preload("res://Assets/images/LeverOff.png")
 
 @onready var broken_sprite: AnimatedSprite2D = $Animated
 @onready var fixed_sprite: Sprite2D = $Sprite2D
@@ -16,6 +16,7 @@ var player_in_range := false
 var player_body: Node2D
 
 func _ready() -> void:
+	add_to_group("interactable") # lets the player show the "F - Interact" prompt
 	if not body_entered.is_connected(_on_body_entered):
 		body_entered.connect(_on_body_entered)
 	if not body_exited.is_connected(_on_body_exited):
@@ -42,7 +43,9 @@ func _on_body_exited(body: Node2D) -> void:
 		$state.visible = false
 
 func _unhandled_input(event: InputEvent) -> void:
-	if player_in_range and (event.is_action_pressed("interact") or event.is_action_pressed("use")):
+	# F interacts; E only counts when the held item is the repair kit (E = use item held)
+	var used_item: bool = event.is_action_pressed("use") and not fixed and player_body != null and player_body.holding == required_item
+	if player_in_range and (event.is_action_pressed("interact") or used_item):
 		if not fixed:
 			if player_body.holding == required_item:
 				_repair()

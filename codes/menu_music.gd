@@ -1,6 +1,6 @@
 extends Node
 
-var _menu_track: AudioStreamMP3 = preload("res://Assets/Final/MainMusic.mp3")
+var _menu_track: AudioStreamMP3 = preload("res://Assets/audio/MainMusic.mp3")
 
 var _player: AudioStreamPlayer
 

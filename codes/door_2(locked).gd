@@ -13,6 +13,9 @@ var unlocked := false  # only used by key doors
 var player_in_range := false
 var player_body: Node2D
 
+func _ready() -> void:
+	add_to_group("interactable") # lets the player show the "F - Interact" prompt
+
 # ADDED: called by the parent after it sets the values
 # (this is the old _ready match block; _ready itself is removed)
 func _apply_sprite() -> void:
@@ -68,7 +71,9 @@ func _all_levers_on() -> bool:
 	return true
 
 func _unhandled_input(event: InputEvent) -> void:
-	if player_in_range and (event.is_action_pressed("interact") or event.is_action_pressed("use")):
+	# F interacts; E only counts when the held item is this door's key (E = use item held)
+	var used_key: bool = event.is_action_pressed("use") and unlock_method == "key" and player_body != null and player_body.holding == required_key
+	if player_in_range and (event.is_action_pressed("interact") or used_key):
 		if _can_unlock():
 			if unlock_method == "key":
 				if not unlocked:
