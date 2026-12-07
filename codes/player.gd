@@ -7,6 +7,7 @@ var holding : String = ""
 var can_move = true
 var knockback_time = 0.0
 var is_punching := false
+var active_potions := {} # item_id -> the potion whose effect is running (so drinking the same kind again can restart it)
 var immune := false # IMMUNITY: set by the immunity potion, blocks all damage
 var blink_tween : Tween # BLINK: the tween that blinks the player during invincible time
 var heart_loss = preload("res://Assets/images/heart loss.png")
@@ -87,11 +88,19 @@ func nearest_pickable():
 			best = item
 	return best
 
-func interactable_in_range() -> bool:
+# "" = nothing in range. Otherwise the text to show above villie: the object's own
+# "Locked" / "Broken" while it can't be used yet, or "F - Interact" when it can.
+func interact_prompt() -> String:
+	var text := ""
 	for node in get_tree().get_nodes_in_group("interactable"):
-		if node.get("player_in_range") == true:
-			return true
-	return false
+		if node.get("player_in_range") != true:
+			continue
+		if node.has_method("blocked_prompt"):
+			var blocked: String = node.blocked_prompt()
+			if blocked != "":
+				return blocked
+		text = "F - Interact"
+	return text
 
 # _input runs before every _unhandled_input, so when we pick something up we mark
 # the press as handled and the levers / doors / exit never see the same F press.
@@ -108,8 +117,8 @@ func _process(_delta: float) -> void:
 	if not dead:
 		if nearest_pickable() != null:
 			text = "F - Pick up" if get_free_slot() != -1 else "Inventory full"
-		elif interactable_in_range():
-			text = "F - Interact"
+		else:
+			text = interact_prompt()
 	$PickupPrompt.text = text
 	$PickupPrompt.visible = text != ""
 
@@ -271,8 +280,6 @@ func gravity(delta):
 		velocity.y += 30
 	else:
 		coyote_timer = coyote_time
-	if position.y > 2000:
-		die()
 
 func use(_holding):
 	if Input.is_action_just_pressed("use"):

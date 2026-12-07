@@ -31,24 +31,15 @@ func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = true
 		player_body = body
-		_update_label()
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = false
 		player_body = null
-		$state.visible = false
 
-func _process(_delta: float) -> void:
-	if player_in_range:
-		_update_label()
-
-func _update_label() -> void:
-	if _can_unlock():
-		$state.visible = false
-	else:
-		$state.text = "LOCKED"
-		$state.visible = true
+# The player shows this above villie instead of "F - Interact" while the door is still locked
+func blocked_prompt() -> String:
+	return "" if _can_unlock() else "Locked"
 
 func _can_unlock() -> bool:
 	match unlock_method:
@@ -80,7 +71,6 @@ func _unhandled_input(event: InputEvent) -> void:
 					_consume_key()
 				unlocked = true
 				target_door.unlocked = true  # lets the player return through the other side
-			$state.visible = false
 			$UnlockDoor.play()
 			player_body.global_position = target_door.global_position
 			print("teleport")

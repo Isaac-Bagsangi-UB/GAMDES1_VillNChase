@@ -12,23 +12,14 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = true
-		_update_label()
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = false
-		$state.visible = false
 
-func _process(_delta: float) -> void:
-	if player_in_range:
-		_update_label()
-
-func _update_label() -> void:
-	if _all_levers_on():
-		$state.visible = false
-	else:
-		$state.text = "LOCKED"
-		$state.visible = true
+# The player shows this above villie instead of "F - Interact" while the exit is still locked
+func blocked_prompt() -> String:
+	return "" if _all_levers_on() else "Locked"
 
 func _all_levers_on() -> bool:
 	if levers.is_empty():
@@ -43,7 +34,6 @@ func _all_levers_on() -> bool:
 func _unhandled_input(event: InputEvent) -> void:
 	if player_in_range and event.is_action_pressed("interact"):
 		if _all_levers_on():
-			$state.visible = false
 			_enter_door()
 		else:
 			$DoorLocked.play()
