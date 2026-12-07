@@ -2,14 +2,14 @@
 
 [ext_resource type="Script" uid="uid://bk8cby40vstga" path="res://codes/pause_menu.gd" id="1_n87rw"]
 [ext_resource type="Script" uid="uid://bxkhud8qngy8b" path="res://codes/Pmenu.gd" id="2_7l7mv"]
-[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="2_myx47"]
-[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="3_5d2l8"]
+[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Assets/images/Button.png" id="2_myx47"]
+[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Assets/images/Button Hover.png" id="3_5d2l8"]
 [ext_resource type="PackedScene" uid="uid://1xbcnhb6qyal" path="res://scenes/volume.tscn" id="3_v4r4p"]
-[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://fonts/slkscrb.ttf" id="5_ofnjo"]
+[ext_resource type="FontFile" uid="uid://dc4kwuab6vayu" path="res://Assets/fonts/slkscrb.ttf" id="5_ofnjo"]
 [ext_resource type="PackedScene" uid="uid://54hm0itp47l0" path="res://scenes/fullscreen_button.tscn" id="7_1s2dm"]
-[ext_resource type="Texture2D" uid="uid://oo488hatjn46" path="res://Custom assets/paused_icon.png" id="9_1rgno"]
+[ext_resource type="Texture2D" uid="uid://oo488hatjn46" path="res://Assets/images/paused_icon.png" id="9_1rgno"]
 [ext_resource type="Script" uid="uid://cgx62k4befjqt" path="res://codes/confirmation.gd" id="10_ofnjo"]
-[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="11_cmnsq"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://Assets/fonts/slkscr.ttf" id="11_cmnsq"]
 [ext_resource type="PackedScene" uid="uid://dwjet83buasqx" path="res://scenes/controls.tscn" id="11_ofnjo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_knqa7"]
@@ -33,6 +33,7 @@ process_mode = 3
 script = ExtResource("1_n87rw")
 
 [node name="Menu" type="Control" parent="." unique_id=776121284]
+visible = false
 custom_minimum_size = Vector2(200, 90)
 layout_mode = 3
 anchors_preset = 15

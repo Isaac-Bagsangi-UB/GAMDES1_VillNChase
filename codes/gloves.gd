@@ -6,7 +6,7 @@ var punch_hit := false
 var damaged := false  # true once the sprite has been swapped to the damaged look
 
 # The sprite shown after the first successful hit
-var damaged_texture = preload("res://Custom assets/gloves_damaged.png")  # <- change this path
+var damaged_texture = preload("res://Assets/images/gloves_damaged.png")  # <- change this path
 
 
 func _init() -> void:

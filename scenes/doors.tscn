@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://j6tjda8lbg5q"]
 
 [ext_resource type="Script" uid="uid://bll5au5qi4mx7" path="res://codes/door_1.gd" id="1_4ybfh"]
-[ext_resource type="Texture2D" uid="uid://b6ebf718h2jbe" path="res://Custom assets/door.png" id="2_4ybfh"]
-[ext_resource type="AudioStream" uid="uid://buf3l0bp3dkol" path="res://Assets/Final/OpenDoor.wav" id="3_af2mo"]
+[ext_resource type="Texture2D" uid="uid://b6ebf718h2jbe" path="res://Assets/images/door.png" id="2_4ybfh"]
+[ext_resource type="AudioStream" uid="uid://buf3l0bp3dkol" path="res://Assets/audio/OpenDoor.wav" id="3_af2mo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cc7sy"]
 size = Vector2(48.25, 75)

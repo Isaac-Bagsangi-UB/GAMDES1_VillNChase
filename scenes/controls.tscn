@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://dwjet83buasqx"]
 
 [ext_resource type="Script" uid="uid://bwdsg2eiu6rpt" path="res://codes/start_screen.gd" id="1_xfy2r"]
-[ext_resource type="Texture2D" uid="uid://dlqg0d3hnx6fc" path="res://Custom assets/tutorial_card.png" id="2_xfy2r"]
-[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Custom assets/Button.png" id="4_hm208"]
-[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Custom assets/Button Hover.png" id="5_5pab1"]
-[ext_resource type="Texture2D" uid="uid://cdg60pis0qkpo" path="res://Custom assets/Yellow Button L.png" id="6_ws7p0"]
-[ext_resource type="Texture2D" uid="uid://c07u2pg80uurt" path="res://Custom assets/Yellow Button.png" id="7_ecdxc"]
-[ext_resource type="Texture2D" uid="uid://uf2le2hmvdv3" path="res://Custom assets/Yellow Button U.png" id="8_qls88"]
-[ext_resource type="Texture2D" uid="uid://ceybt1taybwc1" path="res://Custom assets/Yellow Button R.png" id="9_pcj7n"]
-[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://fonts/slkscr.ttf" id="12_pcj7n"]
+[ext_resource type="Texture2D" uid="uid://dlqg0d3hnx6fc" path="res://Assets/images/tutorial_card.png" id="2_xfy2r"]
+[ext_resource type="Texture2D" uid="uid://df83ii23r7jfy" path="res://Assets/images/Button.png" id="4_hm208"]
+[ext_resource type="Texture2D" uid="uid://ctwxmmccihteo" path="res://Assets/images/Button Hover.png" id="5_5pab1"]
+[ext_resource type="Texture2D" uid="uid://cdg60pis0qkpo" path="res://Assets/images/Yellow Button L.png" id="6_ws7p0"]
+[ext_resource type="Texture2D" uid="uid://c07u2pg80uurt" path="res://Assets/images/Yellow Button.png" id="7_ecdxc"]
+[ext_resource type="Texture2D" uid="uid://uf2le2hmvdv3" path="res://Assets/images/Yellow Button U.png" id="8_qls88"]
+[ext_resource type="Texture2D" uid="uid://ceybt1taybwc1" path="res://Assets/images/Yellow Button R.png" id="9_pcj7n"]
+[ext_resource type="FontFile" uid="uid://btpjpq0vhv2uy" path="res://Assets/fonts/slkscr.ttf" id="12_pcj7n"]
 
 [node name="Controls" type="CanvasLayer" unique_id=1916908168]
 script = ExtResource("1_xfy2r")
@@ -278,7 +278,8 @@ offset_bottom = 347.4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("12_pcj7n")
 theme_override_font_sizes/font_size = 24
-text = "Switch item"
+text = "Switch item
+(or 1 / 2)"
 horizontal_alignment = 2
 
 [node name="Right2" type="TextureRect" parent="PanelContainer/Label6" unique_id=905169204]
