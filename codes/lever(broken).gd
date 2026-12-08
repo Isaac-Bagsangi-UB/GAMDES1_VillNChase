@@ -32,15 +32,15 @@ func _on_body_entered(body: Node2D) -> void:
 		print("pull me")
 		player_in_range = true
 		player_body = body
-		if not fixed:
-			$state.text = "Broken"
-			$state.visible = true
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		player_in_range = false
 		player_body = null
-		$state.visible = false
+
+# The player shows this above villie instead of "F - Interact" while the lever is still broken
+func blocked_prompt() -> String:
+	return "" if fixed else "Broken"
 
 func _unhandled_input(event: InputEvent) -> void:
 	# F interacts; E only counts when the held item is the repair kit (E = use item held)
@@ -58,7 +58,6 @@ func _unhandled_input(event: InputEvent) -> void:
 func _repair() -> void:
 	fixed = true
 	print("lever repaired")
-	$state.visible = false
 
 	# Turn off the animated sprite, switch to the normal one
 	broken_sprite.stop()
