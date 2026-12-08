@@ -5,4 +5,4 @@ extends PickableItem
 
 
 func _init() -> void:
-	item_id = "repair_kit"
+	item_id = "tools"

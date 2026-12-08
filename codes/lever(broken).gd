@@ -1,7 +1,7 @@
 class_name BLever
 extends Area2D
 
-@export var required_item := "repair_kit"
+@export var required_item := "tools"
 
 const TEX_ON = preload("res://Assets/images/LeverOn.png")
 const TEX_OFF = preload("res://Assets/images/LeverOff.png")
@@ -43,7 +43,7 @@ func blocked_prompt() -> String:
 	return "" if fixed else "Broken"
 
 func _unhandled_input(event: InputEvent) -> void:
-	# F interacts; E only counts when the held item is the repair kit (E = use item held)
+	# F interacts; E only counts when the held item is tools (E = use item held)
 	var used_item: bool = event.is_action_pressed("use") and not fixed and player_body != null and player_body.holding == required_item
 	if player_in_range and (event.is_action_pressed("interact") or used_item):
 		if not fixed:
@@ -65,7 +65,7 @@ func _repair() -> void:
 	fixed_sprite.texture = TEX_OFF
 	fixed_sprite.visible = true
 
-	_consume_key_repair_kit()
+	_consume_tool()
 
 func _toggle() -> void:
 	$UnlockDoor.play()
@@ -73,7 +73,7 @@ func _toggle() -> void:
 	fixed_sprite.texture = TEX_ON if is_on else TEX_OFF
 	print("lever is activated" if is_on else "lever is disabled")
 
-func _consume_key_repair_kit() -> void:
+func _consume_tool() -> void:
 	var item = player_body.slots[player_body.active_slot]
 	if item and item.item_id == required_item:
 		player_body.clear_slot()

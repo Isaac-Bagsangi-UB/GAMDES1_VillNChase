@@ -77,6 +77,6 @@ func drop() -> void:
 	$PickupArea.monitoring = true
 
 
-## Override in children. Default: nothing happens (gloves, repair kit, keys).
+## Override in children. Default: nothing happens (gloves, tools, keys).
 func use() -> void:
 	pass

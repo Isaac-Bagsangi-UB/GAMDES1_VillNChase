@@ -28,5 +28,3 @@ texture = ExtResource("2_op20g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea" unique_id=1179798172]
 shape = SubResource("RectangleShape2D_8on1t")
-
-[connection signal="body_entered" from="PickupArea" to="." method="_on_pickup_area_body_entered"]
